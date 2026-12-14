@@ -1,7 +1,7 @@
 # Hi I'm Andres 👋 I ❤️JS, ⚛️ | 🇨🇷
 
 
-Andrés has 20 years of experience in software development. He also has a strong track record with creative agencies and nearshore firms.
+Andrés has over 10 years of experience in software development. He also has a strong track record with creative agencies and nearshore firms.
 
 His mastery in software development and expertise in web and mobile apps let him guide clients from strategy to successful implementation. This ensures solutions that are both innovative and sustainable. Andrés can help you. He can modernize legacy systems, launch new digital products, or optimize development processes. He provides strategic insight and technical leadership.
 
